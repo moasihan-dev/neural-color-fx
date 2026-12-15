@@ -8,7 +8,6 @@
 
 ## Key Features
 - **Zero-Injection External Overlay:** Uses Windows Graphics Capture (WGC), DXGI Desktop Duplication, and DirectComposition/MPO—no proxy `.dll` files dropped into game folders.
-- **Kinetic Reflex-2 (Frame Warp):** Low-latency camera reprojection driven by both **Raw Mouse (`WM_INPUT`)** and **XInput Controller** right-stick input, featuring **3D Strafe-Parallax** (`DepthTex` + strafe), **ADS Foveated Precision** (Right Mouse / Left Trigger), and **Kinetic De-Blur**.
 - **AI Depth & HUD Masking:** Protects crosshairs, minimaps, and UI text while enhancing world lighting, contrast, and color.
 - **HDR & Frame Pacing:** Supports SDR & HDR displays, Allow-Tearing (`VRR`), DirectComposition MPO, and NVIDIA Reflex pacing.
 
